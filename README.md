@@ -4,5 +4,5 @@
 | :---------------------- | :---------------------- | :---------------------- |
 | [Анализ игровой индустрии](project_overview_of_gaming_platforms) | Анализ развития игровой индустрии по историческим данными из открытых источников за период 2000-2013 гг. | *pandas* |
 | [Анализ карты ДТП Кировской области](road_accident_map_kirov_region.ipynb) | Анализ карты ДТП Кировской области | *pandas, numpy* |
-| [Анализ рынка заведений общественного питания Москвы](project_moscow_food_establishments.ipynb) | Анализ рынка заведений общественного питания Москвы | *pandas, numpy, matplotlib, seaborn* |
+| [Анализ рынка заведений общественного питания Москвы](project_moscow_food_establishments.ipynb) | Анализ рынка заведений общественного питания Москвы | *pandas, numpy, matplotlib, seaborn, phik* |
 | [Анализ рынка финансирования стартапов](project_startup_financing.ipynb) | Анализ рынка финансирования стартапов | *pandas, numpy, matplotlib, seaborn и missingno* |
