@@ -7,3 +7,10 @@
 | [Анализ рынка заведений общественного питания Москвы](project_moscow_food_establishments.ipynb) | Анализ рынка заведений общественного питания Москвы | *pandas, numpy, matplotlib, seaborn, phik* |
 | [Анализ рынка финансирования стартапов](project_startup_financing.ipynb) | Анализ рынка финансирования стартапов | *pandas, numpy, matplotlib, seaborn и missingno* |
 | [Разработка A/B-тестирования и анализ результатов приложения](project_analysis_of_metrics_and_AB_testing_of_the_app.ipynb) | Разработка A/B-тестирования и анализ результатов приложения | *pandas, matplotlib, statsmodels* |
+## Проект: A/B‑тестирование и анализ метрик приложения
+
+Основной аналитический ноутбук:  
+[Разработка A/B‑тестирования и анализ результатов приложения](project_analysis_of_metrics_and_AB_testing_of_the_app.ipynb)
+
+Стек технологий: `pandas`, `matplotlib`, `statsmodels`.
+
