@@ -8,4 +8,4 @@
 | [Анализ рынка финансирования стартапов](project_startup_financing.ipynb) | Анализ рынка финансирования стартапов | *pandas, numpy, matplotlib, seaborn и missingno* 
 | [Разработка A/B-тестирования и анализ результатов приложения](project_analysis_of_metrics_and_AB_testing_of_the_app.ipynb) | Разработка A/B-тестирования и анализ результатов приложения | *pandas, matplotlib, statsmodels* |
 | [Анализ системы метрик приложения Procrastinate Pro+](project_application_metric_analysis.ipynb) | Анализ системы метрик приложения Procrastinate Pro+ | *pandas, matplotlib, seaborn* |
-| [Поиск инсайтов и точек роста сервиса доставки еды «Всё.из.кафе»](project_find insights_for_food_delivery service.ipynb) | Поиск инсайтов и точек роста сервиса доставки еды «Всё.из.кафе» | *pandas, numpy, matplotlib, seaborn, sklearn.cluster* |
+| [Поиск инсайтов и точек роста сервиса доставки еды «Всё.из.кафе»](project_find_insights_for_food_delivery_service.ipynb) | Поиск инсайтов и точек роста сервиса доставки еды «Всё.из.кафе» | *pandas, numpy, matplotlib, seaborn, sklearn.cluster* |
