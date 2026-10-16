@@ -43,4 +43,4 @@
 5. Анализ изменений суммы депозитов на платящего пользователя
 6. Формулировка выводов по проведённому анализу.<br> <br> 
 
-**Используемые библиотеки:** pandas, numpy, matplotlib, seaborn, scipy.stats, 
+**Используемые библиотеки:** pandas, numpy, matplotlib, seaborn, scipy.stats
