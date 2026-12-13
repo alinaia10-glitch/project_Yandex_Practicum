@@ -79,9 +79,3 @@
 ## Интерактивный дашборд
 
 [![Открыть дашборд](https://img.shields.io/badge/Открыть_дашборд-Yandex_DataLens-FC3F1D?style=for-the-badge)](https://datalens.ru/9c0i58uvfl9ut-pokazateli-ted-konferenciy?tab=lk)
-
-[Показатели TED-конференций — интерактивный дашборд](https://datalens.ru/9c0i58uvfl9ut-pokazateli-ted-konferenciy?tab=lk)
-
-
-**Автор:** Алина Володина
-
