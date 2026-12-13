@@ -1,4 +1,11 @@
 ## Проект по изучению карты ДТП Кировской области
+
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-150458)
+![NumPy](https://img.shields.io/badge/NumPy-013243)
+![EDA](https://img.shields.io/badge/EDA-6A5ACD)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-4479A1)
+
 Данный проект был выполнен в ходе обучения в Яндекс.Практикуме, профессии "Продуктовый аналитик".
 
 ## Описание <br>
