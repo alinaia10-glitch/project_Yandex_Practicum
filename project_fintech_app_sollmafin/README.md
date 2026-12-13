@@ -1,4 +1,16 @@
 ## Проект по исследованию результатов А/В-теста и поиск инсайтов международного мобильного приложения для онлайн-торговли финансовыми активами SollmaFin
+
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-150458)
+![NumPy](https://img.shields.io/badge/NumPy-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-387EB8)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
+![SciPy](https://img.shields.io/badge/SciPy-0054A6)
+![AB Testing](https://img.shields.io/badge/A%2FB_Testing-D2691E)
+![Statistics](https://img.shields.io/badge/Statistics-7952B3)
+![Product Analytics](https://img.shields.io/badge/Product_Analytics-4479A1)
+![FinTech](https://img.shields.io/badge/FinTech-008080)
+
 Данный проект был выполнен в ходе обучения в Яндекс.Практикуме, профессии "Продуктовый аналитик".
 
 ## Описание <br>
