@@ -1,4 +1,19 @@
 ## Проект по обзору бизнес-показателей маркетплейса
+
+![Python](https://img.shields.io/badge/Python-3776AB)
+![SQL](https://img.shields.io/badge/SQL-4479A1)
+![Pandas](https://img.shields.io/badge/Pandas-150458)
+![NumPy](https://img.shields.io/badge/NumPy-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-387EB8)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
+![SciPy](https://img.shields.io/badge/SciPy-0054A6)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-555555)
+![Product Analytics](https://img.shields.io/badge/Product_Analytics-4479A1)
+![AB Testing](https://img.shields.io/badge/A%2FB_Testing-D2691E)
+![Cohort Analysis](https://img.shields.io/badge/Cohort_Analysis-6A5ACD)
+![Funnel Analysis](https://img.shields.io/badge/Funnel_Analysis-6A5ACD)
+![Unit Economics](https://img.shields.io/badge/Unit_Economics-008080)
+
 Данный проект был выполнен в ходе обучения в Яндекс.Практикуме, профессии "Продуктовый аналитик".
 
 ## Описание <br>
