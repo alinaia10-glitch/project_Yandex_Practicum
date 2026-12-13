@@ -1,4 +1,14 @@
 ## Проект по исследованию рынка стартапов (финансирование и возврат инвестиций)
+
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-150458)
+![NumPy](https://img.shields.io/badge/NumPy-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-387EB8)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
+![Missingno](https://img.shields.io/badge/Missingno-808080)
+![Financial Analytics](https://img.shields.io/badge/Financial_Analytics-008080)
+![EDA](https://img.shields.io/badge/EDA-6A5ACD)
+
 Данный проект был выполнен в ходе обучения в Яндекс.Практикуме, профессии "Продуктовый аналитик".
 
 ## Описание <br>
