@@ -1,4 +1,14 @@
 ## Проект по исследованию рынка заведений общественного питания Москвы
+
+![Python](https://img.shields.io/badge/Python-3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-150458)
+![NumPy](https://img.shields.io/badge/NumPy-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-387EB8)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
+![PhiK](https://img.shields.io/badge/PhiK-7952B3)
+![Market Research](https://img.shields.io/badge/Market_Research-008080)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-2E8B57)
+
 Данный проект был выполнен в ходе обучения в Яндекс.Практикуме, профессии "Продуктовый аналитик".
 
 ## Описание <br>
